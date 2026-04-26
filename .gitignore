@@ -1,0 +1,18 @@
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gemini
+.gemini/
+
+# Misc
+walkthrough.md
+*.zip
+
